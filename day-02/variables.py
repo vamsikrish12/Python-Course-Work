@@ -1,0 +1,27 @@
+print("Assign multiple values to multiple variables")
+num1,num2,num3=10,20,30
+print("number1 values num1")
+print("number1 values num1:",num1)
+print("number1 values num2")
+print("number1 values num2:",num2)
+print("number1 values num3")
+print("number1 values num3:",num3)
+print("all variable refernce are:",id(num1),id(num2),id(num3))
+print("---------------------------------")
+print("Assign multiple values to multiple variables")
+num1,num2,num3=10,10,10
+print("number1 values num1")
+print("number1 values num1:",num1)
+print("number1 values num2")
+print("number1 values num2:",num2)
+print("number1 values num3")
+print("number1 values num3:",num3)
+print("all variable refernce are:",id(num1),id(num2),id(num3))
+print("-------------------------------------------------------------------------------")
+print("swapping the variables")
+a,b=10,20
+print("before swapping")
+print(a,b,id(a),id(b))
+a,b=b,a
+print("after swapping")
+print(a,b,id(a),id(b))
